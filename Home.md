@@ -1,5 +1,5 @@
 Welcome to the alp wiki!
-# application launching platform(実験用)
+# application launching platform  
 
 execute shellscript or any programs by GUI  
 カスタマイズ可能な画面からシェルスクリプトを実行したりするよ  
