@@ -21,7 +21,6 @@ execute shellscript or any programs by GUI
 
 ## Usage
 ```
-alp.mainを実行
 sample.mainを実行
 
 ```
